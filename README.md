@@ -63,5 +63,5 @@ BDD100K 이미지로 YOLOv8s를 전이학습해 보행자·차량·도로 표지
 
 ## 추가 연구
 
-- **한국수어 실시간 번역 연구** 팀장으로 손·몸 동작과 얼굴 표정을 함께 입력받는 모델 구조를 제안하고 영상 데이터 처리 시스템을 개발. 대규모 학습은 시스템 자원 제약으로 일시 중단 [연구 상세](https://poised-knight-3e3.notion.site/42f62c370d0a81c6af8ccba2090a366f)
+- **한국수어 실시간 번역 연구** 팀장으로 손·몸 동작과 얼굴 표정을 함께 입력받는 모델 구조를 제안하고 영상 데이터 처리 시스템을 개발. 대규모 학습은 시스템 자원 제약으로 일시 중단 [연구 상세](https://poised-knight-3e3.notion.site/42f62c370d0a81c6af8ccba2090a366f) · [GitHub 코드](https://github.com/TH-Koo/ksl-translation)
 - **AI 노출도와 고용 분석** 미국의 직종별 AI 노출도, 임금, 고용 데이터를 결합해 지표 간 관계를 분석 [분석 상세](https://poised-knight-3e3.notion.site/AI-42f62c370d0a81139bd3e2124a0f2163)
