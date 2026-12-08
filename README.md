@@ -6,7 +6,7 @@
 
 ## 사용하는 언어와 기술
 
-- **프로그래밍 언어** · Python, C#
+- **프로그래밍 언어** · Python, C
 - **AI·컴퓨터비전** · PyTorch, scikit-learn, TensorFlow·Keras, OpenCV, YOLOv8
 - **서비스·게임 개발** · FastAPI, Selenium, Unity, Firebase
 - **임베디드** · Raspberry Pi, GPIO·PWM 모터 제어
