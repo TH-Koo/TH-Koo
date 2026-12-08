@@ -63,5 +63,5 @@ I fine-tuned YOLOv8s on BDD100K images to detect pedestrians, vehicles, and traf
 
 ## Additional Research
 
-- **Real-Time Korean Sign Language Translation** · Led the team, proposed a model that combines hand and body movements with facial expressions, and developed the video processing system. Large-scale training is on hold due to computing constraints. [Research details](https://poised-knight-3e3.notion.site/42f62c370d0a81c6af8ccba2090a366f)
+- **Real-Time Korean Sign Language Translation** · Led the team, proposed a model that combines hand and body movements with facial expressions, and developed the video processing system. Large-scale training is on hold due to computing constraints. [Research details](https://poised-knight-3e3.notion.site/42f62c370d0a81c6af8ccba2090a366f) · [GitHub repository](https://github.com/TH-Koo/ksl-translation)
 - **AI Exposure and Employment Analysis** · Combined U.S. occupation-level data on AI exposure, wages, and employment to examine relationships among the indicators. [Analysis details](https://poised-knight-3e3.notion.site/AI-42f62c370d0a81139bd3e2124a0f2163)
